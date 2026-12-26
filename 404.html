@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>새 주소로 이동합니다 — SODA Modelltest</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/">
+<meta http-equiv="refresh" content="3;url=https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/">
+<script>
+/* 옛 주소로 PDF · 음원 · 오프라인 파일을 바로 연 경우: 같은 이름의 새 파일로 넘깁니다. 모르는 이름이면 새 목록으로 갑니다. */
+(function () {
+  var neu = 'https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/', mp3 = 'https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/', f = '';
+  try { f = decodeURIComponent(location.pathname).split('/').slice(2).join('/'); } catch (e) {}
+  var ok = /^telc B2 Modelltest [1-5](?:\.[1-3]\.mp3|\.pdf)$/.test(f), ziel = neu;
+  if (ok) ziel = (/\.mp3$/.test(f) ? mp3 : neu) + encodeURIComponent(f);
+  location.replace(ziel + (ok ? location.hash : ''));
+})();
+</script>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#FAFAF8;color:#1E1E1E;display:grid;place-items:center;min-height:100vh;margin:0;padding:24px;text-align:center;line-height:1.7}a{display:inline-block;padding:10px 4px;color:#384568;font-weight:700}@media (prefers-color-scheme:dark){body{background:#14181E;color:#ECEAE4}a{color:#AEB9DD}}</style>
+</head>
+<body>
+<p>이 모의고사는 새 주소로 옮겼습니다.<br><a id="neu" href="https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/">새 주소로 이동하기</a></p>
+</body>
+</html>
